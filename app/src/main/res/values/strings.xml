@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Muda Assistant</string>
+    <string name="tab_assistant">Assistant</string>
+    <string name="tab_utilities">Utilities</string>
+    <string name="tab_settings">Settings</string>
+    <string name="hint_ask_muda">Ask Muda anything...</string>
+    <string name="chip_alarm">Set Alarm</string>
+    <string name="chip_weather">Weather</string>
+    <string name="chip_flashlight">Flashlight</string>
+    <string name="response_confirmation">Yes, I\'m on it</string>
+</resources>
